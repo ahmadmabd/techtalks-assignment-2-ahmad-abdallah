@@ -4,7 +4,7 @@
 
 My goal is to become a stronger Full-Stack MERN Developer with React and Next.js by building depth in backend development, databases, APIs,authentication, testing, and deployment.
 
-The roadmap is based on the skills that appeared repeatedly in my job marketresearch.
+The roadmap is based on the skills that appeared repeatedly in my job marketre search.
 
 ---
 
@@ -12,7 +12,7 @@ The roadmap is based on the skills that appeared repeatedly in my job marketrese
 
 ### Focus
 
-Strengthen my existing frontend knowledge instead of starting from zero.
+Strengthen my existing frontend knowledge instead of starting from zero,for sure include with next.js the full-stck topics (apis,mongoDB...) i meant what i will learn it during this bootcamp.
 
 ### Topics
 
@@ -72,7 +72,7 @@ Develop stronger database and security skills.
 
 ### Topics
 
-- MongoDB
+- MongoDB(most importnat)
 - Mongoose
 - Database schema design
 - CRUD operations
@@ -193,6 +193,5 @@ Based on the market research, my learning priorities are:
 9. Docker and deployment
 10. CI/CD and cloud fundamentals
 
-Technologies such as Kubernetes, advanced GraphQL, Redis, and advanced cloud
-infrastructure will be considered later because they appeared less frequently
-in the selected listings.
+Technologies such as Kubernetes, advanced GraphQL, Redis, and advanced cloud infrastructure will be considered later because they appeared less frequently in the selected listings.
+So no i will just focus on skills that appeared a lot.

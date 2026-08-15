@@ -1,11 +1,8 @@
 # Portfolio Plan
 
-The portfolio projects will be selected based on the skills that appeared
-most frequently in the job market research.
+The portfolio projects will be selected based on the skills that appeared most frequently in the job market research.
 
-The goal is not to create many small projects. Instead, I will build 2–3
-complete applications that demonstrate frontend, backend, database,
-authentication, API, testing, and deployment skills.
+The goal is not to create many small projects. Instead, I will build 2–3 complete applications that demonstrate frontend, backend, database, authentication, API, testing, and deployment skills.
 
 ---
 
@@ -13,8 +10,8 @@ authentication, API, testing, and deployment skills.
 
 ## Purpose
 
-Build a complete e-commerce application demonstrating the core MERN and
-Next.js technologies.
+Build a complete e-commerce application demonstrating the core MERN and Next.js technologies.i alread built one full-stack
+but using html,css,js,node.js.
 
 ## Technologies
 
@@ -25,7 +22,7 @@ Next.js technologies.
 - Express.js
 - MongoDB
 - REST APIs
-- Tailwind CSS
+- Tailwind CSS(i am learning it now in parallel with the bootcamp it does not take a lot of time)
 - Git/GitHub
 
 ## Features
@@ -206,8 +203,7 @@ The projects will be developed progressively.
 
 Project 1 will establish the core full-stack foundation.
 
-Project 2 will demonstrate a different real-world business domain and more
-advanced role-based functionality.
+Project 2 will demonstrate a different real-world business domain and more advanced role-based functionality.
 
 Project 3 will focus strongly on backend, database, and business logic.
 
@@ -222,3 +218,11 @@ Each project should include:
 - Features list
 - Testing information
 - Environment setup instructions
+
+Note: for sure i will include my previous project:
+
+# internship project (medfinder-pharmacy-system)
+
+# E-commerce full-stack project (i built it like my graduational project in university)
+
+# the project that i will build it at the end of the bootcamp.

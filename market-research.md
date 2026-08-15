@@ -282,81 +282,104 @@ Source: LinkedIn
 
 # 3. Pattern Analysis
 
-After comparing the job listings, I identified several recurring technologies and skills.
+After comparing the seven job listings, I identified the technologies and
+skills that appeared most frequently.
 
 ## Frequency Analysis
 
-/-Skill-|-Frequency-|----Priority----/
-/React.js|7/7 | Core/
-/ Node.js| 7/7 | Core/
-/MongoDB | 7/7| Core /  
-/JavaScript|7/7 | Core /  
-/ REST APIs| 7/7 | Core/
-/ Git | 7/7 | Core /  
-/Next.js | Frequently requested | Core for my target /
-/ Express.js | Frequently requested | Core /  
-/TypeScript | Frequently requested | High /  
-/Authentication| Frequently requested|High /
-/Testing | Appears in multiple listings | Medium /
-/ Docker | Appears in multiple listings | Medium /
-/CI/CD | Appears in multiple listings | Medium /
-/Cloud/Deployment|Appears in multiple listings|Medium/
-/ GraphQL | Less common | Secondary /
-/Redis | Less common | Secondary/
-/Kubernetes | Rare | Lower priority/
+| Skill | Mentioned | Required | Preferred | Priority |
+| React.js | 7/7 | 7/7 | 0/7 | High |
+| Node.js | 6/7 | 6/7 | 0/7 | High |
+| MongoDB | 7/7 | 7/7 | 0/7 | High |
+| REST APIs | 7/7 | 7/7 | 0/7 | High |
+| Express.js | 6/7 | 6/7 | 0/7 | High |
+| Next.js | 7/7 | 5/7 | 2/7 | High |
+| JavaScript | 6/7 | 6/7 | 0/7 | High |
+| Git | 5/7 | 5/7 | 0/7 | High |
+| TypeScript | 4/7 | 4/7 | 0/7 | High |
+| Docker | 5/7 | 0/7 | 5/7 | Medium |
+| Cloud Technologies | 5/7 | 0/7 | 5/7 | Medium |
+| CI/CD | 4/7 | 0/7 | 4/7 | Medium |
+| Testing | 2/7 | 0/7 | 2/7 | Medium |
+| Redis | 3/7 | 0/7 | 3/7 | Lower |
+| GraphQL | 2/7 | 1/7 | 1/7 | Lower |
+| Authentication / Authorization | 1/7 | 1/7 | 0/7 | Medium |
+| PostgreSQL | 1/7 | 1/7 | 0/7 | Lower |
+| Redux | 1/7 | 0/7 | 1/7 | Lower |
+| Tailwind CSS | 1/7 | 0/7 | 1/7 | Lower |
 
 ---
 
 # 4. Core Requirements
 
-The strongest recurring requirements in the research are:
+Based on the frequency analysis, the main core requirements for the target Full-Stack MERN path are:
 
-# Frontend
+### Frontend
 
 - React.js
 - Next.js
 - JavaScript
-- HTML/CSS
+- TypeScript
 
-# Backend
+### Backend
 
 - Node.js
 - Express.js
 - REST APIs
 
-# Database
+### Database
 
 - MongoDB
 
-# Development Workflow
+### Development Workflow
 
 - Git / GitHub
 
-These technologies form the foundation of the Full-Stack MERN roles I researched .
+---
+
+# 5. Next.js Analysis
+
+Next.js deserves special attention in this research.
+
+Although Next.js is not part of the traditional MERN acronym, it was mentioned in **all seven listings** that I analyzed.
+
+It was listed as a core requirement in **five of the seven listings** and as a preferred/nice-to-have skill in the other two.
+
+This is especially relevant to my career path because I am already focusing on React.js and Next.js.
+
+Therefore, the research confirms that I should continue developing my Next.js skills rather than treating Next.js as a secondary technology.
+
+At the same time, the research shows that Next.js should be combined with strong backend, database, API, and production skills to become a complete Full-Stack Developer.
 
 ---
 
-# 5. Secondary and Supporting Skills
+# 6. Secondary and Supporting Skills
 
-The research also showed that employers expect developers to have additional skills.
-Important supporting skills include:
+The research also identified several additional skills that appeared less frequently as preferred requirements:
 
-- TypeScript
-- Authentication
-- Authorization
-- Web security
-- Testing
 - Docker
+- Cloud technologies
 - CI/CD
-- Cloud deployment
-- State management
-- API integration
+- Testing
+- Authentication and authorization
+- GraphQL
+- Redis
+- PostgreSQL
+- Redux
+- Tailwind CSS
+
+These technologies will be considered after strengthening the core Full-Stack MERN stack.
 
 ---
 
 # 6. What Surprised Me
 
-- I surprised that the react still appear in the new jobs requirements even Next.js is more developed and newer but i noticed that react.js appeared more than Next.js in jobs.
+# 7. What Surprised Me
+
+- One of the things that surprised me during this research was how strongly React.js continues to appear in current Full-Stack Developer job requirements, even though Next.js is a newer and more advanced framework built on top of React.
+  In my research, React.js appeared as a core requirement in all seven job listings, while Next.js appeared in all seven listings but was listed as a core requirement in five of them and as a preferred skill in two.
+  This showed me that learning Next.js does not replace the need to have a strong understanding of React.js. Instead, employers appear to value both,with React providing the fundamental frontend knowledge and Next.js adding modern full-stack and application development capabilities.
+  This finding confirmed that I should continue improving both React.js and Next.js rather than focusing only on Next.js.
 
 - I surprised that some companies still looking for job positions like java developer, python backend developer,php,c,c++...
 
